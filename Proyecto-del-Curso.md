@@ -7,6 +7,8 @@
 
 ## Niny Johana Parra Garcia
 
+[Presentación](https://drive.google.com/file/d/1g2vk_xg00ZgUBkZTdXYfyuM-8br0KhxT/view?usp=sharing)
+
 ## Sistema de agendamiento para barberias - Stiven Gonzalez Olaya
 [Presentación](https://github.com/user-attachments/files/25319238/Sistema.de.Agendamiento.pdf)
 
