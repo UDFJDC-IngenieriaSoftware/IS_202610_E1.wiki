@@ -23,6 +23,6 @@ MiTurno
 | Apellido | Nombre   | Correo UD | Usuario GitHub |
 |----------|----------|----------|----------|
 | Ariza Londoño   | Andres Felipe | afarizal@udistrital.edu.co   |afarizal1099   |
-| Capera Pereira  | Danna Paola   | ...@udistrital.edu.co   |Cell 3   |
+| Capera Pereira  | Danna Paola   | dpcaperap@udistrital.edu.co   |DannaPaolaCP24   |
 | Gonzalez Olaya  | Stiven        | stgonzalezo@udistrital.edu.co   |iamstivgo   |
 | Parra Garcia    | Niny Johana   | njparrag@udistrital.edu.co   |DevNiny  | 
