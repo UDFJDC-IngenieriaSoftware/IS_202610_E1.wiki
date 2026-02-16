@@ -1,5 +1,5 @@
 ### Nombre del líder
-
+Stiven Gonzalez Olaya
 ### Nombre de la aplicación
 MiTurno
 
