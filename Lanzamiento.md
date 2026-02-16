@@ -1,14 +1,15 @@
 ### Nombre del líder
 
 ### Nombre de la aplicación
+MiTurno
 
 ### Reglas de funcionamiento
 
 ### Integrantes
 
-| Apellido | Nombre   | Usuario UD | Usuario GitHub |
+| Apellido | Nombre   | Correo UD | Usuario GitHub |
 |----------|----------|----------|----------|
-| Ariza Londoño   | Andres Felipe | 20261099001   |Cell 3   |
-| Capera Pereira  | Danna Paola   | Cell 6   |Cell 3   |
-| Gonzalez Olaya  | Stiven        | 20261099005   |iamstivgo   |
-| Parra Garcia    | Niny Johna    | Cell 9   |Cell 3   |
+| Ariza Londoño   | Andres Felipe | ...@udistrital.edu.co   |Cell 3   |
+| Capera Pereira  | Danna Paola   | ...@udistrital.edu.co   |Cell 3   |
+| Gonzalez Olaya  | Stiven        | stgonzalezo@udistrital.edu.co   |iamstivgo   |
+| Parra Garcia    | Niny Johna    | ...@udistrital.edu.co   |Cell 3   |
