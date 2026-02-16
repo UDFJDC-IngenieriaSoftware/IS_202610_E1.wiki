@@ -14,4 +14,4 @@ MiTurno
 | Ariza Londoño   | Andres Felipe | afarizal@udistrital.edu.co   |afarizal1099   |
 | Capera Pereira  | Danna Paola   | ...@udistrital.edu.co   |Cell 3   |
 | Gonzalez Olaya  | Stiven        | stgonzalezo@udistrital.edu.co   |iamstivgo   |
-| Parra Garcia    | Niny Johna    | njparrag@udistrital.edu.co   |DevNiny  | 
+| Parra Garcia    | Niny Johana   | njparrag@udistrital.edu.co   |DevNiny  | 
