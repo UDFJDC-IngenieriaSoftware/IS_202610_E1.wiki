@@ -15,4 +15,4 @@
 [Presentación](https://github.com/user-attachments/files/25319238/Sistema.de.Agendamiento.pdf)
 
 # Propuesta consolidada
-Video propuesta de MiTurno: [Video](https://github.com/user-attachments/files/25319238/Sistema.de.Agendamiento.pdf)
+Video propuesta de MiTurno: [Video](https://www.youtube.com/watch?v=gUej78jqOak)
