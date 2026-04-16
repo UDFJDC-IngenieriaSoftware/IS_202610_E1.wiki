@@ -4,3 +4,6 @@ Documento PMP: [PMP MiTurno](https://udistritaleduco-my.sharepoint.com/:w:/r/per
 
 
 Documento SRS: [SRS MiTurno](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/dpcaperap_udistrital_edu_co/IQBDZiNipnxyQpCedlmSJyCMAcEdQWxlw-bonHlsXhBbJ6Y?e=z763jj)
+
+
+Documento Estimación de esfuerzo: [Estimación de esfuerzo MiTurno](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/dpcaperap_udistrital_edu_co/IQAQVEYHEHrGRp8JPtmG_PbEAUp7zXZUDbKEF1_tV3WGYD0?e=sefwiM)
