@@ -7,3 +7,6 @@ Documento SRS: [SRS MiTurno](https://udistritaleduco-my.sharepoint.com/:w:/g/per
 
 
 Documento Estimación de esfuerzo: [Estimación de esfuerzo MiTurno](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/dpcaperap_udistrital_edu_co/IQAQVEYHEHrGRp8JPtmG_PbEAUp7zXZUDbKEF1_tV3WGYD0?e=sefwiM)
+
+
+Documento de diseño de Software [SDD MiTurno](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/afarizal_udistrital_edu_co/IQBRRmsGftXXTa3qIuvqmKNeAYtiyGU-TOdLWo9UZ2HqtLU?e=ATWNep)
