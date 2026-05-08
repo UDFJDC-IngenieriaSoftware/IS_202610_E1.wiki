@@ -20,7 +20,7 @@
 | Integrante | Diagrama |
 |------------|----------|
 | **Danna** | [Ver diagrama →](https://udistritaleduco-my.sharepoint.com/:b:/g/personal/dpcaperap_udistrital_edu_co/IQANQzFpkDGqQoNHYYom-WlHAYcqm9Eu8y-bWRMTMdfqk1c?e=e8eGNe) |
-| **Stiven** | [Ver diagrama →](enlace) |
+| **Stiven** | [Ver diagrama →](https://github.com/user-attachments/assets/fcd74f1d-ea1e-4d09-8efc-247f9dcecc81) |
 | **Niny** | [Ver diagrama →](https://drive.google.com/file/d/1imKN-KmD6P_CtCw4CSif9Ou024hkOI4h/view?usp=drive_link) |
 | **Andrés** | [Ver diagrama →](enlace) |
 
